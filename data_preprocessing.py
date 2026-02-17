@@ -1,7 +1,6 @@
 """
 Data Preprocessing Module
-Author: Your Name
-Description: Handles cleaning, encoding, and feature preparation for churn modeling.
+Handles cleaning, encoding, and feature preparation for churn modeling:)
 """
 
 import pandas as pd
@@ -47,3 +46,4 @@ def preprocess_data(df: pd.DataFrame):
     X_test = scaler.transform(X_test)
 
     return X_train, X_test, y_train, y_test, scaler
+
